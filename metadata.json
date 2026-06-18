@@ -1,0 +1,6 @@
+{
+  "name": "Madrasa Boarding Finance Manager",
+  "description": "Comprehensive accounting and financial management application with Bengali language support for residential madrasas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
